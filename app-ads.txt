@@ -1,0 +1,10 @@
+OWNERDOMAIN=mehmetakifcan.github.io
+
+# Google AdMob (publisher ID from the AdMob App ID ca-app-pub-8700622788118475)
+google.com, pub-8700622788118475, DIRECT, f08c47fec0942fa0
+
+# Unity LevelPlay / ironSource Ads
+# PASTE HERE: LevelPlay dashboard > Settings > app-ads.txt (copy the full list)
+
+# Unity Ads
+# PASTE HERE: Unity Monetization dashboard > Setup > Organization Settings > app-ads.txt (copy the full list)
